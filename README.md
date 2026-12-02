@@ -55,7 +55,7 @@ Add transactions in a fast inline row (`⌘N`), type a calculation like `(4*2)+1
 <td valign="top">
 
 ### 🏦 Connect your accounts, privately
-Sync your banks through [SimpleFIN Bridge](https://www.simplefin.org/) and your brokerages, read-only, through [SnapTrade](https://snaptrade.com/). Credentials are stored only in your Mac's Keychain, never in your file. SabioFlow never places, changes or cancels an order.
+Sync your banks through [SimpleFIN Bridge](https://www.simplefin.org/) and your brokerages, read-only, through [SnapTrade](https://snaptrade.com/). Credentials are stored only in your Mac's Keychain, never in your file. SabioFlow never places, changes or cancels an order. Connections are provided by those companies, not by SabioFlow; see [Third-party connections](#third-party-connections).
 
 </td>
 <td valign="top">
@@ -158,6 +158,19 @@ SabioFlow is not yet notarized by Apple, so macOS asks for confirmation the firs
 SabioFlow checks for new versions at most once a day (you can turn this off in **Settings › General**, or check any time from **SabioFlow › Check for Updates…**). It always shows you what changed and **never installs anything on its own**.
 
 Before installing, the app verifies the update's cryptographic signature and makes a backup copy of your open document. The only thing the check downloads is a small public file with the latest version number; nothing about you or your data is sent.
+
+## Third-party connections
+
+SabioFlow is free. It does not charge for the app, sell subscriptions or process any payment.
+
+Connecting your accounts is optional and relies on independent third-party services: [SimpleFIN Bridge](https://www.simplefin.org/) for banks and [SnapTrade](https://snaptrade.com/) for brokerages. They are operated by their own companies, not by SabioFlow or Atrom. All product names belong to their respective owners.
+
+- **Availability is up to the provider.** Whether an institution can be connected, stays connected or syncs correctly depends on the provider and on the institution, not on SabioFlow. Connections can fail, be limited or change without notice.
+- **Fees are up to the provider.** These services may charge for access (memberships, subscriptions or similar). Any such payment is made directly to them, under their own terms and pricing, and never through SabioFlow. Check their websites for current plans and prices.
+- **Support for a connection problem starts with the provider.** SabioFlow only reads what they return; it cannot fix, restore or guarantee a connection.
+- **Their terms and privacy policies apply** to the data they handle when you use their service.
+
+You can use SabioFlow without connecting anything: add transactions by hand or import files (CSV, OFX, QFX, QIF, Quicken).
 
 ## Privacy
 
