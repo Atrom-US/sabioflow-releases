@@ -30,7 +30,7 @@ Most money apps want your login, your bank credentials and a monthly fee, and th
 
 - 🔒 **Your data stays with you.** Everything lives in a single `.sabioflow` file on your Mac. Back it up, move it, or open it on another Mac like any other document.
 - 🔑 **Optional password protection.** Encrypt your file with SQLCipher 4 (AES‑256) and keep the password in your Mac's Keychain.
-- 🚫 **No telemetry. No ads. No account.** The app has no analytics and never uploads your data.
+- 🚫 **No telemetry. No ads. No account.** The app has no analytics. Your document is never uploaded; the optional AI assistant sends only your question and totals to the provider you choose.
 - ⚡ **Built to be fast.** A native Mac app (Tauri 2 + Rust) with a register that stays smooth even with years of history.
 - ♿ **Accessible by design.** Full keyboard control, light and dark modes, checked against WCAG 2.2 AA.
 
@@ -83,13 +83,27 @@ Rules and suggestions learn from how you categorize. The **Review** inbox catche
 <td valign="top">
 
 ### 🗓️ Budgets and reports you can act on
-A monthly budget that shows what is left in every category, scheduled transactions, and spending, income, cash flow and net worth reports. Save the ones you use and export them to CSV.
+A monthly budget that shows what is left in every category, and spending, income, cash flow and net worth reports. Save the ones you use and export them to CSV.
 
 </td>
 <td valign="top">
 
 ### 🏢 Personal and business, side by side
 Keep business accounts separate, assign a business expense paid with a personal card, and track money you lend or owe to people.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 💳 Installment purchases
+Record how many months you pay a purchase in, with or without interest, link the bank's installment charges so nothing is counted twice, and see what you still owe on the dashboard.
+
+</td>
+<td valign="top">
+
+### 💬 Ask about your money (optional)
+An AI assistant that uses Claude, OpenAI or Gemini with your own API key, stored in your Mac's Keychain. It only sends your question and aggregated totals. Off until you set it up; see [Privacy](#privacy).
 
 </td>
 </tr>
@@ -163,7 +177,7 @@ Before installing, the app verifies the update's cryptographic signature and mak
 
 SabioFlow is free. It does not charge for the app, sell subscriptions or process any payment.
 
-Connecting your accounts is optional and relies on independent third-party services: [SimpleFIN Bridge](https://www.simplefin.org/) for banks and [SnapTrade](https://snaptrade.com/) for brokerages. They are operated by their own companies, not by SabioFlow or Atrom. All product names belong to their respective owners.
+Connecting your accounts is optional and relies on independent third-party services: [SimpleFIN Bridge](https://www.simplefin.org/) for banks and [SnapTrade](https://snaptrade.com/) for brokerages. They are operated by their own companies, not by SabioFlow or Atrom. The same applies to the AI provider you choose for the optional assistant ([Anthropic](https://www.anthropic.com/), [OpenAI](https://openai.com/) or [Google](https://ai.google.dev/)): your API key, your account, their fees and their terms. All product names belong to their respective owners.
 
 - **Availability is up to the provider.** Whether an institution can be connected, stays connected or syncs correctly depends on the provider and on the institution, not on SabioFlow. Connections can fail, be limited or change without notice.
 - **Fees are up to the provider.** These services may charge for access (memberships, subscriptions or similar). Any such payment is made directly to them, under their own terms and pricing, and never through SabioFlow. Check their websites for current plans and prices.
@@ -180,7 +194,10 @@ You can use SabioFlow without connecting anything: add transactions by hand or i
   - fetch exchange rates (it sends only currency codes and dates),
   - sync your bank through SimpleFIN, **if you choose to connect it**,
   - read your brokerage accounts (read-only) through SnapTrade, **if you choose to connect it**, and
+  - ask the AI provider you chose, **only if you set up the assistant** with your own key and accept its notice, and
   - check for updates.
+
+The assistant sends your question and aggregated amounts, currency, months and category and group names. It never sends payees, descriptions, notes, attachments, account or bank names, individual transactions or credentials. It can also share the same read-only tools with Claude Desktop or Claude Code on your Mac, through a local connection that is off by default.
 
 ## License
 
